@@ -2260,7 +2260,9 @@
         "pdf_link": "https://arxiv.org/pdf/2610.16158v1",
         "summary": "Conflict-graph search can stagnate despite effective operators when interventions fail to address the conflicts blocking progress. A disruptive intervention may also require further search before its value emerges. We propose CIPHEUR, a large language model (LLM)-guided framework that connects conflict evidence to coordinated intervention and recovery through Structured Intervention Units (SIUs). The shared control interface supports offline synthesis of executable policies and online contextual...",
         "category": "cs.NE"
-      },
+      }
+    ],
+    "q-bio.NC": [
       {
         "title": "ZENO: Nonlinear filtering with Zakai Equation Neural Operators",
         "authors": "Aaditya Prasad, Steven W. Flavell, Brian DePasquale",
@@ -2268,7 +2270,7 @@
         "link": "http://arxiv.org/abs/2610.32926v1",
         "pdf_link": "https://arxiv.org/pdf/2610.32926v1",
         "summary": "State inference and parameter learning for nonlinear filters is a core computation for scientific machine learning with varied applications in engineering and neuroscience. The unnormalized filtering distribution is governed by the Zakai equation, a stochastic partial differential equation (SPDE) that combines the forward Kolmogorov operator (known as the Fokker-Planck equation) with observed likelihood updates. Although solving these high-dimensional SPDEs is often impossible analytically and i...",
-        "category": "cs.NE"
+        "category": "q-bio.NC"
       },
       {
         "title": "Estimation of the Cyclopean Eye from Binocular Free Visual Explorations",
@@ -2277,7 +2279,7 @@
         "link": "http://arxiv.org/abs/2610.32564v1",
         "pdf_link": "https://arxiv.org/pdf/2610.32564v1",
         "summary": "Binocular video-oculography records separate signals for each eye, yet human visual processing and oculomotor control operate relative to a single, virtual cyclopean eye. This study addresses the estimation of the cyclopean eye during binocular free visual exploration, a target-free paradigm widely used for the screening of neurological disorders. Using eye-tracking data collected at 1 kHz from 113 participants across three cohorts (patients with Parkinson's Disease, age-matched healthy controls...",
-        "category": "cs.NE"
+        "category": "q-bio.NC"
       },
       {
         "title": "From Heterogeneity to Function: Enhanced Modular Dynamic Range in Hierarchical Brain Networks",
@@ -2286,7 +2288,7 @@
         "link": "http://arxiv.org/abs/2610.32328v1",
         "pdf_link": "https://arxiv.org/pdf/2610.32328v1",
         "summary": "Hierarchical and modular organization defines brain architecture, yet how it supports flexible computation and functional specialization remains unclear. Although dynamic range is a hallmark of efficient information processing, its distribution across modules and hierarchical levels remains largely unexplored. Here, we show that hierarchical-modular networks naturally generate heterogeneous modular dynamics and firing rates, extending regimes of critical-like dynamics with enhanced intrinsic tim...",
-        "category": "cs.NE"
+        "category": "q-bio.NC"
       },
       {
         "title": "Phase-based Edge Coupling: Modeling Overlapping Functional Architectures and High-Order Edge-to-Edge Interactions in EEG Networks",
@@ -2295,7 +2297,7 @@
         "link": "http://arxiv.org/abs/2610.32286v1",
         "pdf_link": "https://arxiv.org/pdf/2610.32286v1",
         "summary": "Network neuroscience has traditionally relied on node-centric approaches, which are inherently limited in capturing the brain's overlapping functional architectures and higher-order edge-to-edge interactions. The emerging edge-centric paradigm addresses this gap by shifting the analytical unit from nodes to edges. However, while edge-centric models have been established for DTI and fMRI, comparable EEG methodologies have yet to be developed. In this study, we proposed a Phase-based Edge-centric ...",
-        "category": "cs.NE"
+        "category": "q-bio.NC"
       },
       {
         "title": "Virtual Placebo: a scoping review of control conditions in randomized controlled trials of psychological immersive virtual reality interventions",
@@ -2304,7 +2306,7 @@
         "link": "http://arxiv.org/abs/2610.32232v1",
         "pdf_link": "https://arxiv.org/pdf/2610.32232v1",
         "summary": "Research on immersive virtual reality (IVR) as a therapeutic tool is growing rapidly, with randomized controlled trials (RCTs) now commonplace. Yet the control conditions in many of these studies that claim strong specific IVR effects vary from usual care to active immersive experiences, making it difficult to draw clinically meaningful conclusions. We conducted a scoping review of recent literature on psychological IVR interventions to assess the main forms of control conditions used and their ...",
-        "category": "cs.NE"
+        "category": "q-bio.NC"
       },
       {
         "title": "A Mathematical Theory of the Jacobian Lens",
@@ -2313,7 +2315,7 @@
         "link": "http://arxiv.org/abs/2610.31955v1",
         "pdf_link": "https://arxiv.org/pdf/2610.31955v1",
         "summary": "Recent work from Anthropic introduced a new interpretability tool, called the Jacobian lens (J-lens, Gurnee et al., 2026). This method identified linear directions in the hidden states of frontier language models that had properties reminiscent of working memory-like representations. However, it is unclear what mechanistic properties of such features make them detectable to the J-lens. To this end, we introduce a mathematical theory of the J-lens, and show that it preferentially identifies coher...",
-        "category": "cs.NE"
+        "category": "q-bio.NC"
       },
       {
         "title": "Dynamics of random recurrent neural networks: colored noise and sublinear activations",
@@ -2322,7 +2324,7 @@
         "link": "http://arxiv.org/abs/2610.31575v1",
         "pdf_link": "https://arxiv.org/pdf/2610.31575v1",
         "summary": "We study the dynamics of recurrent neural networks with random couplings, sublinear odd activation functions, and temporally correlated noise. Using large N methods, we determine stationary correlations and distinguish the loss of local linear stability from the onset of chaos, characterized by a positive largest Lyapunov exponent. These thresholds delimit an intermediate regime in which local instability coexists with asymptotic stability under a common noise history. Their separation depends o...",
-        "category": "cs.NE"
+        "category": "q-bio.NC"
       },
       {
         "title": "Music Between Two Minds: Individual Signatures, Shared States, and the Emergence of Creative Interaction",
@@ -2331,7 +2333,7 @@
         "link": "http://arxiv.org/abs/2610.31131v1",
         "pdf_link": "https://arxiv.org/pdf/2610.31131v1",
         "summary": "Some of the most valued forms of human creativity arise between people-in conversation, collaboration, and improvised music-yet how two minds jointly regulate the flow of novelty in real time remains unknown. Here we examined the information dynamics of interpersonal improvisation using 986 professional jazz improvisations. Pitch-based fluctuations of uncertainty and surprise behaved as signatures of individual identity: the two partners differed within 90% of takes, performers were identifiable...",
-        "category": "cs.NE"
+        "category": "q-bio.NC"
       },
       {
         "title": "Gate-Based Feature Importance in Simulation-Based Inference for EEG: A Cautionary Tale",
@@ -2340,7 +2342,7 @@
         "link": "http://arxiv.org/abs/2610.30364v1",
         "pdf_link": "https://arxiv.org/pdf/2610.30364v1",
         "summary": "Simulation-based inference (SBI) provides a powerful way to fit mechanistic models to data, but offers little insight into which information in the data shapes the inferred parameter values. It could therefore benefit from robust and inexpensive interpretability methods. Learned weighting mechanisms such as feature gates provide a potential route to low-cost interpretability, although their interpretation assumes that predictive training reveals which inputs drive performance. We examined this a...",
-        "category": "cs.NE"
+        "category": "q-bio.NC"
       },
       {
         "title": "The medium is the message: How neurometabolic entanglement generates conscious experience",
@@ -2349,7 +2351,7 @@
         "link": "http://arxiv.org/abs/2610.30217v1",
         "pdf_link": "https://arxiv.org/pdf/2610.30217v1",
         "summary": "Most neuroscientific accounts of consciousness assume that conscious experience is constituted by the information conveyed between neurons. The physical-chemical details of the metabolic and physiological processes that convey this information are correspondingly presumed to be relevant only insofar as they support the organization of information processes. We describe an alternative perspective that denies this presumed independence of the processing of neural information and the metabolic-phys...",
-        "category": "cs.NE"
+        "category": "q-bio.NC"
       },
       {
         "title": "Bio-Inspired Auditory Processing: Coupling Parallel Resonate-and-Fire Dynamics with Ternary Recurrent Networks for Speech Recognition",
@@ -2358,7 +2360,7 @@
         "link": "http://arxiv.org/abs/2610.29720v2",
         "pdf_link": "https://arxiv.org/pdf/2610.29720v2",
         "summary": "Spiking Neural Networks (SNNs) promise energy-efficient inference through sparse, event-driven computation, yet remain constrained on continuous, context-dependent tasks such as automatic speech recognition (ASR). A key bottleneck is the Leaky Integrate-and-Fire (LIF) neuron, whose membrane decay erases information across pauses and phonetic boundaries while it must both extract features and retain long-range context. Inspired by cortical separation of nonlinear filtering and somatic integration...",
-        "category": "cs.NE"
+        "category": "q-bio.NC"
       },
       {
         "title": "Vagus nerve stimulation strengthens beta- and gamma-rate auditory steady-state responses in rat cortex",
@@ -2367,7 +2369,7 @@
         "link": "http://arxiv.org/abs/2610.29042v1",
         "pdf_link": "https://arxiv.org/pdf/2610.29042v1",
         "summary": "Background: Gamma entrainment using sensory stimulation (GENUS) is under study as a treatment for neurological disease, but cortical engagement is variable. Vagus nerve stimulation (VNS) modulates cortical state and sound-evoked beta-gamma activity, suggesting that it may strengthen responses to rhythmic sensory input. Objective: To determine whether VNS strengthens auditory steady-state responses across beta and gamma rates and whether the effect depends on cortical region and sensory drive. Me...",
-        "category": "cs.NE"
+        "category": "q-bio.NC"
       },
       {
         "title": "A Reverse-Gold Theorem: Positive-Data Identification by Substrate-Bounded Contrastive Learners",
@@ -2376,7 +2378,7 @@
         "link": "http://arxiv.org/abs/2610.28747v1",
         "pdf_link": "https://arxiv.org/pdf/2610.28747v1",
         "summary": "Gold's theorem shows that no learner can identify an arbitrary language in a superfinite class from positive presentations alone. We prove a positive result of a different shape. Fix an innate \\emph{recursive contrast operator} $R$ mapping any string to a finite set of structurally bounded perturbations of it, and a discriminative scorer of bounded capacity trained by InfoNCE-style contrastive estimation \\citep{vandenoord2018,macollins2018} on self-generated perturbations. Under a faithfulness c...",
-        "category": "cs.NE"
+        "category": "q-bio.NC"
       },
       {
         "title": "What I Disbelieve: Quantifying Belief With Negative Ranking Functions",
@@ -2385,7 +2387,7 @@
         "link": "http://arxiv.org/abs/2610.28357v1",
         "pdf_link": "https://arxiv.org/pdf/2610.28357v1",
         "summary": "A challenge in exploring the psychology of human uncertainty is its measurement and quantification. Prior work has focused almost exclusively on probability, while the formal theories developed in philosophy are rarely tested. We tested Wolfgang Spohn's ranking theory, a normative account in which belief is graded by ordinal ranks of disbelief that combine by minimization rather than addition, as a descriptive model of human belief. Across six experiments, participants assigned ranks of disbelie...",
-        "category": "cs.NE"
+        "category": "q-bio.NC"
       },
       {
         "title": "Does a Flux-Defined Markov Blanket Screen Self-Replicating Gray--Scott Spots? A Computational Test of a Blanket Condition from the Free Energy Principle",
@@ -2394,7 +2396,7 @@
         "link": "http://arxiv.org/abs/2610.27235v1",
         "pdf_link": "https://arxiv.org/pdf/2610.27235v1",
         "summary": "Friston's free energy principle holds that a system separated from its environment by a Markov blanket---a boundary whose states statistically screen its interior from its exterior---can be treated as performing approximate Bayesian inference, and that such blankets arise wherever coupling is short-range. We test this blanket condition in a concrete nonlinear pattern-forming system: self-replicating spots in a reaction-diffusion model that persist, compete, and reproduce. Directed boundary excha...",
-        "category": "cs.NE"
+        "category": "q-bio.NC"
       },
       {
         "title": "Cross-disorder Learning of Imaging-derived Joint Mophometric Markers in Alzheimer's and Parkinson's Diseases",
@@ -2403,7 +2405,7 @@
         "link": "http://arxiv.org/abs/2610.27150v1",
         "pdf_link": "https://arxiv.org/pdf/2610.27150v1",
         "summary": "As two most prevalent neurodegenerative diseases (NDDs), Alzheimer's disease (AD) and Parkinson's disease (PD) shared commonalities both in symptomology and pathophysiology. However, to what extent and in what way these two distinct disorders overlap remain underexplored. In this study, we propose an explicit, interpretable and spatially adaptive transfer learning framework to elucidate the morphometric biomarkers linked to AD and PD. We applied such high-dimensional machine learning model to tw...",
-        "category": "cs.NE"
+        "category": "q-bio.NC"
       },
       {
         "title": "Representing short-term movement to reveal animal identity and learning progress",
@@ -2412,7 +2414,7 @@
         "link": "http://arxiv.org/abs/2610.27140v1",
         "pdf_link": "https://arxiv.org/pdf/2610.27140v1",
         "summary": "How learning progresses over time and varies across individuals is a longstanding question in cognitive and behavioral science. However, a major challenge is identifying observable behavioral measures that faithfully capture learning progression. Existing approaches commonly rely on predefined behavioral features or task-level performance, while fine-scale posture and movement in freely behaving animals remain less explored. In this paper, we ask: can short-term movement trajectories reveal lear...",
-        "category": "cs.NE"
+        "category": "q-bio.NC"
       },
       {
         "title": "Ontic state recovery through prediction",
@@ -2421,7 +2423,7 @@
         "link": "http://arxiv.org/abs/2610.27139v1",
         "pdf_link": "https://arxiv.org/pdf/2610.27139v1",
         "summary": "We encounter a system through its responses, yet its state concerns how the system is. Predicting further responses promises knowledge beyond what is immediately observed. What that knowledge tells us about the system's state depends on what we mean by a state in the first place. We give this notion a model-relative meaning: a state is the complete response profile over a specified query universe, and configurations agreeing on every query are regarded as the same state. From this perspective, a...",
-        "category": "cs.NE"
+        "category": "q-bio.NC"
       },
       {
         "title": "Affective Valence as the Interoceptive Rate of Change of Jacobian Scale",
@@ -2430,7 +2432,7 @@
         "link": "http://arxiv.org/abs/2610.26350v1",
         "pdf_link": "https://arxiv.org/pdf/2610.26350v1",
         "summary": "Affect is widely held to depend on interoception. This paper proposes that valence is the rate at which interoception moves a self-sustaining system's responsiveness relative to its terminal set (roughly, death). Responsiveness is formalised as the scale of the system's Jacobian and interoception as its internal inputs: receptors, signals and forecasts of its energy reserve. Changes in responsiveness that bypass interoception, such as brain damage, are not felt. Language models have no valence b...",
-        "category": "cs.NE"
+        "category": "q-bio.NC"
       },
       {
         "title": "PyGPLA: A Python Package for Generalized Phase Locking Analysis",
@@ -2439,7 +2441,7 @@
         "link": "http://arxiv.org/abs/2610.26304v1",
         "pdf_link": "https://arxiv.org/pdf/2610.26304v1",
         "summary": "Spike-field couplings measure the links between neuronal spiking and local field potential (LFP) and provide a tool to study how neural populations coordinate activity across spatial and temporal scales. While modern high-density electrophysiology enables the simultaneous recording of numerous LFP channels and neuronal units, this massive scale poses significant statistical and computational challenges for conventional pairwise coupling analyses. The number of channel-unit comparisons grows rapi...",
-        "category": "cs.NE"
+        "category": "q-bio.NC"
       },
       {
         "title": "HP-GSBS: Accelerating greedy state boundary search with reusable interval statistics",
@@ -2448,7 +2450,7 @@
         "link": "http://arxiv.org/abs/2610.25898v2",
         "pdf_link": "https://arxiv.org/pdf/2610.25898v2",
         "summary": "Greedy State Boundary Search (GSBS) identifies transitions between relatively stable neural activity patterns in continuous recordings. Repeated template reconstruction and correlation evaluation make analyses across recordings and parameter settings computationally expensive. We present HP-GSBS, an open-source implementation that expresses the matching objective as additive interval contributions and computes t-distance from reusable correlation statistics. Streaming candidate reduction, sequen...",
-        "category": "cs.NE"
+        "category": "q-bio.NC"
       },
       {
         "title": "Simulating Infant Senses with Age-Tuned Networks",
@@ -2457,7 +2459,7 @@
         "link": "http://arxiv.org/abs/2610.25377v1",
         "pdf_link": "https://arxiv.org/pdf/2610.25377v1",
         "summary": "What a newborn sees, hears and feels, and how this changes month by month, has been measured sense by sense, with different methods and in different units. We bring these measurements together for the first two years of life and ask whether small neural networks tuned to a given age can turn them into a quick, inspectable simulation of sensory perception. Each sense's immaturity is written as a fixed, age-indexed filter on the input, and a small prediction network learns behind it over the first...",
-        "category": "cs.NE"
+        "category": "q-bio.NC"
       },
       {
         "title": "Spontaneous brain-wide rotational dynamics constrain cue-evoked behavior",
@@ -2466,7 +2468,7 @@
         "link": "http://arxiv.org/abs/2610.25061v1",
         "pdf_link": "https://arxiv.org/pdf/2610.25061v1",
         "summary": "Uncovering low-dimensional representations of brain-wide neural dynamics and their relationship to behavior remains a central challenge. Here, we show that spontaneous brain-wide rotational dynamics constrain cue-evoked behavior and learning. To systematically establish these findings, we developed a dimensionality-reduction technique called Rotational Component Analysis (RCA) that optimizes the detection of low-variance rotational modes even within individual trials. We applied RCA to motor-cor...",
-        "category": "cs.NE"
+        "category": "q-bio.NC"
       },
       {
         "title": "Multilingual Brain Decoding Reveals Shared Cortical Semantic Geometry",
@@ -2475,7 +2477,7 @@
         "link": "http://arxiv.org/abs/2610.26927v1",
         "pdf_link": "https://arxiv.org/pdf/2610.26927v1",
         "summary": "Human languages differ markedly in lexical and syntactic form yet can convey similar semantic content. The neural basis of this cross-language semantic commonality remains unclear. Here we developed a multilingual brain decoding framework and analysed brain recordings from 227 participants spanning Chinese, English and French. We found that cortical semantic representations exhibited consistent semantic geometry relationships across languages and individuals, revealing a shared cortical semantic...",
-        "category": "cs.NE"
+        "category": "q-bio.NC"
       },
       {
         "title": "Longitudinal fMRI reveals multi-network reconfiguration and a recurrent frontoparietal shift across rest and task states during adult aging",
@@ -2484,7 +2486,7 @@
         "link": "http://arxiv.org/abs/2610.24433v1",
         "pdf_link": "https://arxiv.org/pdf/2610.24433v1",
         "summary": "Functional connectivity changes across adult aging, but most evidence is cross-sectional, and covariance-based connectivity depends on blood oxygenation level dependent (BOLD) fluctuation amplitude. Covariance decline can reflect changing fluctuation amplitude, and its interpretation may depend on whether normalization uses signal amplitude or includes estimated noise. It is also unclear which longitudinal changes recur across brain states. We analyzed 852 adults (baseline age 36-89 years) from ...",
-        "category": "cs.NE"
+        "category": "q-bio.NC"
       },
       {
         "title": "Spaceflight-associated Motion Sickness in Commercial Crew Astronauts",
@@ -2493,7 +2495,7 @@
         "link": "http://arxiv.org/abs/2610.24216v1",
         "pdf_link": "https://arxiv.org/pdf/2610.24216v1",
         "summary": "Spaceflight-associated motion sickness, including space motion sickness (SMS) and terrestrial readaptation motion sickness (TRMS), has presented as the most operationally limiting effect on the human in the days following a gravity transition. Published data suggest that astronaut head movements provoke symptoms, but those studies rarely controlled for them. Most previous studies use postflight retrospective reporting and have not quantified temporal dynamics or persistence of symptoms; no study...",
-        "category": "cs.NE"
+        "category": "q-bio.NC"
       },
       {
         "title": "Deep LLM layers expose passage-level context in EEG during silent reading",
@@ -2502,7 +2504,7 @@
         "link": "http://arxiv.org/abs/2610.23638v1",
         "pdf_link": "https://arxiv.org/pdf/2610.23638v1",
         "summary": "In a previous report we showed that a decoder can recover open-vocabulary word-level information from 19-channel EEG recorded during silent reading, by aligning short EEG windows with hidden-state embeddings of the presented word taken from a large language model (LLM). That analysis contrasted two of the model's 33 layers: the context-free input embedding and one mid-depth layer. Here we ask how EEG-decodable structure is distributed over the full depth of the language model. We trained one dec...",
-        "category": "cs.NE"
+        "category": "q-bio.NC"
       },
       {
         "title": "Distributional signatures of computation: inferring mechanisms from computation time distributions",
@@ -2511,7 +2513,7 @@
         "link": "http://arxiv.org/abs/2610.23607v1",
         "pdf_link": "https://arxiv.org/pdf/2610.23607v1",
         "summary": "Computational complexity theory provides a framework for analysing abstract models of computation, whereas computational systems operate as finite physical implementations whose behaviour is shaped by their architecture and physical substrate. In such systems, computational organisation cannot be directly characterised from algorithms or internal representations. Building on the use of reaction time distributions to constrain mechanisms in cognitive science, we introduce an empirical framework f...",
-        "category": "cs.NE"
+        "category": "q-bio.NC"
       },
       {
         "title": "EEG Lempel-Ziv Complexity vis-à-vis Autocorrelation Function",
@@ -2520,7 +2522,7 @@
         "link": "http://arxiv.org/abs/2610.23231v1",
         "pdf_link": "https://arxiv.org/pdf/2610.23231v1",
         "summary": "Measures of signal complexity have become increasingly popular in electroencephalography (EEG), where they are often interpreted as indicators of neural information processing, dynamical richness, or conscious state. In contrast, classical measures of temporal dependence, such as the autocorrelation function (ACF), remain more directly linked to known physiological mechanisms and are easier to interpret. The present work revisits, for the EEG practicioner, the relation between normalized Lempel-...",
-        "category": "cs.NE"
+        "category": "q-bio.NC"
       },
       {
         "title": "What Shapes Brain Alignment of Large Language Models during Dialogue? Insights from Language Production and Comprehension",
@@ -2529,7 +2531,7 @@
         "link": "http://arxiv.org/abs/2610.22961v1",
         "pdf_link": "https://arxiv.org/pdf/2610.22961v1",
         "summary": "Brain alignment of large language models (LLMs) offers a way to investigate representational similarities between LLMs and the human brain during language processing. While previous studies have mainly focused on passive language comprehension, little is known about such alignment during dialogue, in which speakers engage in both language production and comprehension. In this study, using fMRI data collected during dialogue, we examine brain alignment during language production and comprehension...",
-        "category": "cs.NE"
+        "category": "q-bio.NC"
       },
       {
         "title": "Brain-Aligned Multimodal LLMs for Social and Emotional Understanding of Cartoon Movies",
@@ -2538,7 +2540,7 @@
         "link": "http://arxiv.org/abs/2610.22706v1",
         "pdf_link": "https://arxiv.org/pdf/2610.22706v1",
         "summary": "Multimodal large language models (MLLMs) offer scalable annotations of social and affective content, but their temporal agreement with human judgments and neural predictive value require further evaluation. We compared diffusion-based and autoregressive MLLMs with continuous human Theory of Mind (ToM) and affective valence ratings across three short cartoon movies. Behavioral analyses assessed temporally aligned Pearson correlations, rating distributions, and the effects of preceding scene descr...",
-        "category": "cs.NE"
+        "category": "q-bio.NC"
       },
       {
         "title": "Alignment of visual brain encoding models with individual perceptual similarity judgments",
@@ -2547,7 +2549,7 @@
         "link": "http://arxiv.org/abs/2610.22569v2",
         "pdf_link": "https://arxiv.org/pdf/2610.22569v2",
         "summary": "Encoding models that predict brain activation responses to images have traditionally been trained to maximize accuracy when predicting observed brain data. However, their internal representations may not reflect individual human perception. In this work, we investigate whether we can fine-tune brain encoding models to better align their representations with individuals' similarity judgments. Using similarity judgments of 100 images from 8 participants in the Natural Scenes Dataset (NSD), we adap...",
-        "category": "cs.NE"
+        "category": "q-bio.NC"
       },
       {
         "title": "Upper bounds on the number of causal pieces in spiking neural networks",
@@ -2556,7 +2558,7 @@
         "link": "http://arxiv.org/abs/2610.22484v1",
         "pdf_link": "https://arxiv.org/pdf/2610.22484v1",
         "summary": "The input space of single-spike neural networks decomposes into causal pieces, and the number of causal pieces has been shown to provide a lower bound on the approximation error for some spiking neural networks. While this decomposition is applicable to a wide range of spiking neuron models, the limits of how many causal pieces can be realised by spiking neural networks are still unknown. In this work, we derive two complementary upper bounds on the number of causal pieces in feedforward single-...",
-        "category": "cs.NE"
+        "category": "q-bio.NC"
       },
       {
         "title": "Mutual Information in High-Dimensional Neural Coding",
@@ -2565,7 +2567,7 @@
         "link": "http://arxiv.org/abs/2610.22206v1",
         "pdf_link": "https://arxiv.org/pdf/2610.22206v1",
         "summary": "Estimating mutual information in large neural populations is limited by the exponential growth of possible neural response patterns. Here we apply a Monte Carlo framework to make this problem tractable by sampling from a conditionally independent population model fit from single-neuron responses. The estimator accurately recovers analytical ground truth, corrects finite-data bias, and scales to empirical recordings containing 100 to 10,000 neurons from visual cortex, hippocampus, and retina. Acr...",
-        "category": "cs.NE"
+        "category": "q-bio.NC"
       },
       {
         "title": "Transferable conditional brain charts link cortico-subcortical structure to Alzheimer's disease progression",
@@ -2574,7 +2576,7 @@
         "link": "http://arxiv.org/abs/2610.21660v1",
         "pdf_link": "https://arxiv.org/pdf/2610.21660v1",
         "summary": "Normative models chart how brain measures vary across the lifespan, expressing each individual as a deviation from a healthy reference. However, most regional models of cortical thickness disregard dependencies between cortical and subcortical anatomy, and transferring them to a new site typically requires retraining or a recalibration of location and scale alone. We condition lifespan norms of cortical thickness on subcortical volume, such that each deviation indicates whether an individual's c...",
-        "category": "cs.NE"
+        "category": "q-bio.NC"
       },
       {
         "title": "Neural Computation Runs on Dissipative Structures Under Cyclic Calibration: A Systems Perspective on Sleep",
@@ -2583,7 +2585,7 @@
         "link": "http://arxiv.org/abs/2610.21486v1",
         "pdf_link": "https://arxiv.org/pdf/2610.21486v1",
         "summary": "Biological function operates far from thermodynamic equilibrium, sustained by metastable structures that continuously cycle through synthesis, function execution, and degradation--consuming energy and exporting entropy in the process. Neural computation exemplifies this dissipative organization, relying on low-entropy structures engaged in dynamic processes that define key information transfer and processing parameters such as gain, threshold, and integration time. This perspective proposes that...",
-        "category": "cs.NE"
+        "category": "q-bio.NC"
       },
       {
         "title": "Language Models Share a Readout Bottleneck in Working Memory",
@@ -2592,7 +2594,7 @@
         "link": "http://arxiv.org/abs/2610.21176v1",
         "pdf_link": "https://arxiv.org/pdf/2610.21176v1",
         "summary": "Large language models (LLMs) reproduce a human working-memory signature on the N-back task: performance declines as memory load N increases, and errors concentrate on lures, items that repeat the current stimulus at a neighboring but incorrect serial position. We ask whether this shared behavioral signature reflects a shared mechanism. The literature offers two candidate accounts. On a precision account, softmax attention cannot concentrate its weight on the item N positions back, so adjacent it...",
-        "category": "cs.NE"
+        "category": "q-bio.NC"
       },
       {
         "title": "Statistical Mechanics of Spike Trains: Self-Consistent Activity Ensembles and Phase Transitions",
@@ -2601,7 +2603,7 @@
         "link": "http://arxiv.org/abs/2610.20971v1",
         "pdf_link": "https://arxiv.org/pdf/2610.20971v1",
         "summary": "We introduce a statistical-mechanical framework for spiking neuronal systems in which entire spike trains, defined as spatiotemporal configurations of discrete events, are treated as microstates of the system. Instead of modeling explicit network dynamics, we construct an ensemble over complete spike histories and assign to each configuration an effective energy functional that quantifies its consistency with intrinsic synaptic interactions.   This formulation leads to a Boltzmann-like distribut...",
-        "category": "cs.NE"
+        "category": "q-bio.NC"
       },
       {
         "title": "Cross-subject decoding of imagined speech from scalp EEG: a leakage-controlled evaluation on three public corpora",
@@ -2610,7 +2612,7 @@
         "link": "http://arxiv.org/abs/2610.20954v1",
         "pdf_link": "https://arxiv.org/pdf/2610.20954v1",
         "summary": "Objective. A decoder of imagined speech that works for a new user without calibration would make a non-invasive speech interface practical. We tested whether imagined-speech content recorded with scalp electroencephalography (EEG) transfers across people, and examined why accuracy within a single person remains low. Approach. We analyzed three public corpora, ds003626, KaraOne and Track 3 of the 2020 International Brain-Computer Interface Competition, under a protocol that enforces split integri...",
-        "category": "cs.NE"
+        "category": "q-bio.NC"
       },
       {
         "title": "How large an effect would we have seen? Positive controls, detection floors and dataset pitfalls in scalp-EEG speech decoding",
@@ -2619,7 +2621,7 @@
         "link": "http://arxiv.org/abs/2610.20942v1",
         "pdf_link": "https://arxiv.org/pdf/2610.20942v1",
         "summary": "Objective. Studies that decode imagined speech from scalp electroencephalography (EEG) commonly validate their pipelines with a positive control, usually overt speech, and report null results without stating what effect size the pipeline could have detected. Approach. Using ds003626 (\"Thinking out loud\"), KaraOne and Track 3 of the 2020 International Brain-Computer Interface Competition, we audited decoding of overt speech, articulator preparation and imagined speech with artifact-channel subset...",
-        "category": "cs.NE"
+        "category": "q-bio.NC"
       },
       {
         "title": "Awakening as a Trait-Level Transformation of Consciousness",
@@ -2628,7 +2630,7 @@
         "link": "http://arxiv.org/abs/2610.20856v1",
         "pdf_link": "https://arxiv.org/pdf/2610.20856v1",
         "summary": "Awakening is reported across contemplative traditions yet remains poorly defined in science, where it is often conflated with transient states induced by meditation or psychedelics, obscuring its significance for theories of consciousness and cognitive architecture. We treat awakening as a functional construct capturing convergence across Hindu and Buddhist sources, phenomenological and psychometric findings, and neuroimaging evidence. Synthesizing these literatures, we find convergent evidence ...",
-        "category": "cs.NE"
+        "category": "q-bio.NC"
       },
       {
         "title": "Two dissociable axes of brain hierarchical dynamics track universal and population-specific effects of mindfulness",
@@ -2637,7 +2639,7 @@
         "link": "http://arxiv.org/abs/2610.20854v1",
         "pdf_link": "https://arxiv.org/pdf/2610.20854v1",
         "summary": "How mental training reshapes the temporal architecture of large-scale brain dynamics and how these mechanisms differ between healthy and clinically vulnerable populations remains poorly understood. Time-averaged neural measures collapse the multi-scale nature of brain activity, obscuring the dynamic processes through which behavioural interventions reorganise hierarchical brain function. Here, applying a sliding-window Temporal Irreversibility Index to source-reconstructed EEG across three compl...",
-        "category": "cs.NE"
+        "category": "q-bio.NC"
       },
       {
         "title": "Semantic Alignment of EEG and Text: A Contrastive Learning Framework for Decoding Imagined Speech",
@@ -2646,7 +2648,7 @@
         "link": "http://arxiv.org/abs/2610.20766v1",
         "pdf_link": "https://arxiv.org/pdf/2610.20766v1",
         "summary": "Imagined speech decoding from EEG offers a promising route toward naturalistic brain-computer interfaces. Traditional closed-set classifiers treat semantic categories as independent labels and do not explicitly exploit relationships among linguistic intents, limiting output flexibility. We adapt a multimodal contrastive learning framework to imagined speech, aligning EEG trials with language representations in the embedding space of a frozen pretrained text encoder. An EEG encoder is trained wit...",
-        "category": "cs.NE"
+        "category": "q-bio.NC"
       },
       {
         "title": "EEG Correlates of Verbal and Perceptual Reasoning",
@@ -2655,7 +2657,7 @@
         "link": "http://arxiv.org/abs/2610.19979v1",
         "pdf_link": "https://arxiv.org/pdf/2610.19979v1",
         "summary": "Identifying the neural underpinnings of intelligence is one of the major goals of modern intelligence research. However, few imaging studies explore the high extremes of intelligence, and most use only a single composite IQ score. This study used quantitative EEG recordings to investigate correlations between the EEG variables of individual alpha peak frequency, relative power, and coherence, and scores on verbal and perceptual reasoning tests in participants with IQs from the low-average to exc...",
-        "category": "cs.NE"
+        "category": "q-bio.NC"
       },
       {
         "title": "Reciprocity coordinates a three-way trade-off in recurrent neural circuits",
@@ -2664,7 +2666,7 @@
         "link": "http://arxiv.org/abs/2610.19949v1",
         "pdf_link": "https://arxiv.org/pdf/2610.19949v1",
         "summary": "Biological neural circuits contain both unidirectional and reciprocal connections, but how reciprocity affects circuit computation remains unclear. We varied reciprocity \\r{ho} across 21 levels in recurrent-network simulations while holding network size, connection density, and directed-edge count fixed. Low-reciprocity networks produced more diverse stimulus-driven activity and performed better on four continuous-input tasks, whereas higher reciprocity generally improved performance on three de...",
-        "category": "cs.NE"
+        "category": "q-bio.NC"
       },
       {
         "title": "How Long Is the Coast of a Neuron? Resolution-Dependent Interaction Order and Computational Capacity",
@@ -2673,7 +2675,7 @@
         "link": "http://arxiv.org/abs/2610.19487v1",
         "pdf_link": "https://arxiv.org/pdf/2610.19487v1",
         "summary": "Mandlebrot's coastline paradox reframes measurement as a joint property of an object and its ruler. Here we ask how observational resolution shapes the apparent structure of neural computation. We introduce a scale-indexed decomposition that separates the predictive information captured by direct dependencies from the residual outside that model family. Exact constructions show that projection can convert higher-order dependence into pairwise structure. Projection can increase the direct fractio...",
-        "category": "cs.NE"
+        "category": "q-bio.NC"
       },
       {
         "title": "Effects of cortisol time-scales in a model of emotion regulation",
@@ -2682,7 +2684,7 @@
         "link": "http://arxiv.org/abs/2610.19282v1",
         "pdf_link": "https://arxiv.org/pdf/2610.19282v1",
         "summary": "Stress reshapes cortico-limbic dynamics across multiple timescales, with important consequences for healthy and pathological arousal responses. We develop and analyze a Wilson-Cowan model of prefrontal-amygdala circuitry, incorporating excitatory and inhibitory populations involved in emotional regulation. The effects of stress cortisol are represented as history-dependent modulations of two stress-sensitive interactions: recurrent prefrontal excitation and inhibition of basolateral amygdala pri...",
-        "category": "cs.NE"
+        "category": "q-bio.NC"
       },
       {
         "title": "Simulating Alzheimer's amyloid-like pathology on a fly central nervous system connectome",
@@ -2691,7 +2693,7 @@
         "link": "http://arxiv.org/abs/2610.19153v1",
         "pdf_link": "https://arxiv.org/pdf/2610.19153v1",
         "summary": "In Alzheimer's disease, the amount of pathology in the brain is an imperfect predictor of how much function is lost. Pathology leads to that loss through neural circuits, but these cannot be observed neuron by neuron in patients. This study therefore simulated the central nervous system of the adult male Drosophila melanogaster: 166,700 integrate-and-fire neurons wired by the MaleCNS connectome. The simulator reproduced a published fly brain model (rate correlation 0.9997). Three kinds of damage...",
-        "category": "cs.NE"
+        "category": "q-bio.NC"
       },
       {
         "title": "Two Routes to Interoceptive Prioritisation: Dissociating Likelihood Precision and Preference Reweighting in Active Inference",
@@ -2700,7 +2702,7 @@
         "link": "http://arxiv.org/abs/2610.18617v1",
         "pdf_link": "https://arxiv.org/pdf/2610.18617v1",
         "summary": "An embodied agent must prioritise among competing bodily needs. In active inference, it can respond to an urgent need by increasing the precision of information about that need or by increasing its preference for outcomes that relieve it. We compare these two interventions, separately and together, in a foraging gridworld with three lethal needs, and ask how each changes survival, perception and the body model the agent learns. Precision sharpens interoceptive posteriors and improves survival. P...",
-        "category": "cs.NE"
+        "category": "q-bio.NC"
       },
       {
         "title": "Sense-Making phase transition framework for Affect",
@@ -2709,7 +2711,7 @@
         "link": "http://arxiv.org/abs/2610.18115v1",
         "pdf_link": "https://arxiv.org/pdf/2610.18115v1",
         "summary": "Contemporary accounts of affect emphasize different perspectives, ranging from the regulation of bodily states in allostatic approaches to the relational and sense-making character stressed by enactive theories. Here, we show that affect can be made explicit within the sense-making phase transition framework previously introduced for the perception of an inner sensation. Within this same formal structure, each stable minimum of the sense-making potential defines an affective state: its position ...",
-        "category": "cs.NE"
+        "category": "q-bio.NC"
       }
     ],
     "stat.ML": [

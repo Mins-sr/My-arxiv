@@ -2260,7 +2260,9 @@
         "pdf_link": "https://arxiv.org/pdf/2609.37193v1",
         "summary": "We study whether the coordinate dependence of the improved Self-Organizing Migrating Algorithm (iSOMA) can be reduced while retaining its inexpensive leader-directed migration mechanism. We introduce iSOMA-AR, which learns a basis from successful migration displacements and selectively applies the standard perturbation mask in that basis. On the complete noiseless BBOB suite, iSOMA- AR significantly outperformed baseline iSOMA across matched conditions, with the largest gains on geometrically di...",
         "category": "cs.NE"
-      },
+      }
+    ],
+    "q-bio.NC": [
       {
         "title": "Interplay between Excitability and Noise in Analog Spiking Neurons",
         "authors": "Léopold Van Brandt, Alon Ascoli, Michele Bonnin, et al.",
@@ -2268,7 +2270,7 @@
         "link": "http://arxiv.org/abs/2610.06720v1",
         "pdf_link": "https://arxiv.org/pdf/2610.06720v1",
         "summary": "A spiking neuron is a dynamical system exhibiting a limit cycle (a spike) when subject to sufficiently excitatory input. Famous neuroscience experiments by Bryant and Segundo as well as Mainen and Sejnowski revealed that the spike times of some biological neurons are more reliable when subject to time-varying stimuli compared to constant ones. Provided with an industrial physics-based transient noise SPICE simulation framework compatible with foundry transistor compact models, we have demonstrat...",
-        "category": "cs.NE"
+        "category": "q-bio.NC"
       },
       {
         "title": "COMPASS 2.0: psychometric representational similarity analysis distinguishes symptom structure from personal signal",
@@ -2277,7 +2279,7 @@
         "link": "http://arxiv.org/abs/2610.06615v1",
         "pdf_link": "https://arxiv.org/pdf/2610.06615v1",
         "summary": "Language models can score psychiatric questionnaires from speech, but agreement with self-report may reflect the questionnaire rather than the person. We introduce psychometric representational similarity analysis, a framework for comparing the structure of speech-derived scores, self-report, item wording and theory, and implement it alongside person-level construct scoring in COMPASS 2.0. We show how similarly worded items induce covariance without psychological signal. In pre-registered discov...",
-        "category": "cs.NE"
+        "category": "q-bio.NC"
       },
       {
         "title": "NeuroCBIR: A Fast and Accurate Image Retrieval System for Whole-Brain and Region-Specific MRI",
@@ -2286,7 +2288,7 @@
         "link": "http://arxiv.org/abs/2610.06502v1",
         "pdf_link": "https://arxiv.org/pdf/2610.06502v1",
         "summary": "Content-based image retrieval (CBIR) in neuroimaging enables the identification of structurally similar brain scans, supporting diagnosis, prognosis, and treatment planning; however, existing methods are often limited to small datasets, single brain regions, or coarse class labels, thereby restricting their clinical utility and generalizability.   Here, we present NeuroCBIR, a framework for fast and flexible retrieval of both whole-brain and region-specific 3D T1w MRI scans. A total of 103 corti...",
-        "category": "cs.NE"
+        "category": "q-bio.NC"
       },
       {
         "title": "From communication to computation in neurons-on-a-chip: an in silico study of neurotopomorphic computing",
@@ -2295,7 +2297,7 @@
         "link": "http://arxiv.org/abs/2610.06065v1",
         "pdf_link": "https://arxiv.org/pdf/2610.06065v1",
         "summary": "Living neuronal networks transform inputs through recurrent cellular and population dynamics, yet it is unknown which network architecture supports which computation. Neurons-on-a-chip turn this question into a design problem because microchannels guide axonal growth and set the network architecture. We introduce IC$^3$, an Integrated Characterisation of Communication-Driven Computation, which characterizes network state through neuronal dynamics, functional communication, and structural support...",
-        "category": "cs.NE"
+        "category": "q-bio.NC"
       },
       {
         "title": "CoHyFuse: Condition-wise Hypergraph Fusion with Global Connectome in Task-fMRI",
@@ -2304,7 +2306,7 @@
         "link": "http://arxiv.org/abs/2610.05913v1",
         "pdf_link": "https://arxiv.org/pdf/2610.05913v1",
         "summary": "Task-fMRI connectomes reveal state-dependent neural reconfigurations, yet conventional methods marginalize these signals by aggregating distinct conditions into static pairwise graphs, thereby obscuring condition-specific multi-ROI organization. We introduce CoHyFuse, a condition-aware ROI-centered hypergraph framework that constructs a task-state-specific incidence matrix from condition-wise functional connectivity (FC)-profile embeddings, allowing the same ROI to form different multi-ROI hyper...",
-        "category": "cs.NE"
+        "category": "q-bio.NC"
       },
       {
         "title": "Lightweight Semantic EEG Foundation Model for Frozen Cross-Disorder Transfer",
@@ -2313,7 +2315,7 @@
         "link": "http://arxiv.org/abs/2610.05503v1",
         "pdf_link": "https://arxiv.org/pdf/2610.05503v1",
         "summary": "Large-scale EEG foundation models have demonstrated promising transferability across neurological disorders, but often require millions of parameters and substantial computational resources. In this paper, we present the Universal Semantic EEG Foundation Model (USE-FM), a lightweight EEG foundation model that learns transferable neural representations through self-supervised signal reconstruction on the Temple University Hospital EEG Corpus (TUEG). After pretraining, the encoder is frozen and ev...",
-        "category": "cs.NE"
+        "category": "q-bio.NC"
       },
       {
         "title": "Recurrent network dynamics explain the time course of perceptual grouping in natural scenes",
@@ -2322,7 +2324,7 @@
         "link": "http://arxiv.org/abs/2610.05419v1",
         "pdf_link": "https://arxiv.org/pdf/2610.05419v1",
         "summary": "How the brain groups image elements into coherent objects in natural scenes remains unclear. Existing models for grouping in biological vision rely on simplified stimuli with explicit boundaries and cannot explain human behavior in naturalistic settings. We propose a mechanistic framework in which recurrent interactions propagate enhanced neuronal activity within and between cortical areas. The framework links computational principles, neural circuitry and perceptual psychology. Local boundary s...",
-        "category": "cs.NE"
+        "category": "q-bio.NC"
       },
       {
         "title": "Efficiency and robustness partition the solution space for memory in recurrent networks",
@@ -2331,7 +2333,7 @@
         "link": "http://arxiv.org/abs/2610.04697v1",
         "pdf_link": "https://arxiv.org/pdf/2610.04697v1",
         "summary": "In computational neuroscience, task-trained recurrent neural networks (RNNs) are commonly used as a testbed for exploring the space of recurrent circuit solutions compatible with a particular function. However, these networks are subject to inductive biases that may be misaligned with those of biological circuits, which operate under various efficiency and robustness constraints. Here, using a minimal stimulus recall task, we systematically characterize how the solution space of recurrent neural...",
-        "category": "cs.NE"
+        "category": "q-bio.NC"
       },
       {
         "title": "Heterarchy in the Brain: Control as a Spectrum, Not a Chain of Command",
@@ -2340,7 +2342,7 @@
         "link": "http://arxiv.org/abs/2610.04643v1",
         "pdf_link": "https://arxiv.org/pdf/2610.04643v1",
         "summary": "Neuroscience treats the brain as a control hierarchy, with cortical systems governing subcortical mechanisms. We argue that this mistakes a configuration for an architecture. Local asymmetries of influence are real, but control is relational and process-specific; because neural elements constrain one another across concurrent processes, relations can form cycles that resist a stable ranking. Evidence from learned action, cortico-cerebellar and thalamocortical loops, and defensive behavior shows ...",
-        "category": "cs.NE"
+        "category": "q-bio.NC"
       },
       {
         "title": "Beyond Completion Time: A Multimodal Approach to Characterizing Eye-Hand Coordination During the Nine-Hole Peg Test in Multiple Sclerosis",
@@ -2349,7 +2351,7 @@
         "link": "http://arxiv.org/abs/2610.04145v1",
         "pdf_link": "https://arxiv.org/pdf/2610.04145v1",
         "summary": "Multiple sclerosis (MS) can impair upper-extremity function through motor, sensory, cognitive, and visual deficits. Although the Nine-Hole Peg Test (9-HPT) is widely used to assess dexterity, completion time alone provides limited insight into the eye-hand coordination underlying performance. We characterized 9-HPT performance in nine people with MS (PwMS) and nine healthy controls using simultaneous eye tracking, markerless hand tracking, and object detection. Each peg cycle was divided into tr...",
-        "category": "cs.NE"
+        "category": "q-bio.NC"
       },
       {
         "title": "Multimodal Physiological Decoding Reveals Individualized Arousal Dynamics in Closed-Loop Neurofeedback",
@@ -2358,7 +2360,7 @@
         "link": "http://arxiv.org/abs/2610.04113v1",
         "pdf_link": "https://arxiv.org/pdf/2610.04113v1",
         "summary": "Most arousal-based brain-computer interfaces (BCIs) use EEG to decode cognitive state. But arousal is an autonomic process. We examined if peripheral physiological signals give a better decode of task-related arousal. We used a public dataset from a difficult boundary-avoidance flight task. In this task, participants received EEG-based BCI neurofeedback, sham feedback, or no feedback. We trained a multimodal deep learning decoder on heart rate, heart rate variability (HRV), respiration, electrod...",
-        "category": "cs.NE"
+        "category": "q-bio.NC"
       },
       {
         "title": "MEM as an Extension of Recurrent Processing Theory: Toward a Motivational Account of Consciousness",
@@ -2367,7 +2369,7 @@
         "link": "http://arxiv.org/abs/2610.04057v1",
         "pdf_link": "https://arxiv.org/pdf/2610.04057v1",
         "summary": "Victor Lamme's Recurrent Processing Theory (RPT) proposes that the feedforward sweep (FFS) can extract and categorize visual features unconsciously, while conscious vision emerges through recurrent processing and feedback interactions across representational levels. The Motivated Emotional Mind (MEM) model, developed by Wiesław L. Galus and Janusz A. Starzyk, retains this core principle but embeds it in an embodied architecture integrating multilayer networks, semi-hierarchical semblions, recept...",
-        "category": "cs.NE"
+        "category": "q-bio.NC"
       },
       {
         "title": "Stability of Phase-locked States of Weakly Coupled Izhikevich Neurons",
@@ -2376,7 +2378,7 @@
         "link": "http://arxiv.org/abs/2610.04025v1",
         "pdf_link": "https://arxiv.org/pdf/2610.04025v1",
         "summary": "The Izhikevich model is a computationally efficient neuron model that can exhibit a wide range of firing patterns observed in the brain. However, it is a discontinuous dynamical system, which means the methods for applying weakly coupled oscillator theory developed for continuous dynamical systems cannot be applied. Therefore, the collective behaviour of coupled Izhikevich model has not been fully studied. To our knowledge, we carry out the first computation of the phase model for an Izhikevich ...",
-        "category": "cs.NE"
+        "category": "q-bio.NC"
       },
       {
         "title": "Broken scale symmetries in undercomplete linear autoencoders",
@@ -2385,7 +2387,7 @@
         "link": "http://arxiv.org/abs/2610.03640v1",
         "pdf_link": "https://arxiv.org/pdf/2610.03640v1",
         "summary": "Neural network loss landscapes have many symmetries, which are preserved by gradient flow but broken by finite-stepsize stochastic gradient descent (SGD). A canonical example of such a symmetry is scale in homogeneous networks: one can scale up the parameters in one layer and down in the next without changing the network output. Previous work has documented cases in which SGD breaks this symmetry in favor of balancing gradient noise or minimizing fluctuations. Here, we show that the solution geo...",
-        "category": "cs.NE"
+        "category": "q-bio.NC"
       },
       {
         "title": "Contrastive Neural Embeddings Reveal Individual Traits Beyond Conversational Role",
@@ -2394,7 +2396,7 @@
         "link": "http://arxiv.org/abs/2610.03410v1",
         "pdf_link": "https://arxiv.org/pdf/2610.03410v1",
         "summary": "Contrastive representation learning is increasingly used to recover low-dimensional structure from neural recordings, but its output is typically validated by decoding accuracy rather than by the geometry of the manifold it produces. We apply CEBRA to EEG recorded from dyads in conversation, and analyze the resulting embedding, which training constrains to the 2D sphere. Labels describing the dyads, including the absolute difference between partners' autism-quotient scores, decode well above cha...",
-        "category": "cs.NE"
+        "category": "q-bio.NC"
       },
       {
         "title": "The Score Is Not the Structure: Brain Alignment and Cross-Lingual Transfer",
@@ -2403,7 +2405,7 @@
         "link": "http://arxiv.org/abs/2610.03827v1",
         "pdf_link": "https://arxiv.org/pdf/2610.03827v1",
         "summary": "Researchers often support the claim that a model shares structure with the brain, or across languages, by reporting a similarity score. We ask what such a score reads when the shared structure is absent, or when the tool that measures it does not work. We check two settings, and in both the score is not what it appears. First, a probe trained to tell grammatical from ungrammatical sentences in one language transfers worse to more distant languages, the usual evidence for shared structure. But th...",
-        "category": "cs.NE"
+        "category": "q-bio.NC"
       },
       {
         "title": "Response Variability and Stability in Human Reasoning",
@@ -2412,7 +2414,7 @@
         "link": "http://arxiv.org/abs/2610.03008v1",
         "pdf_link": "https://arxiv.org/pdf/2610.03008v1",
         "summary": "Understanding how humans reason -- and how reasoning responses vary across tasks and individuals -- remains a core challenge for modeling and explanation in cognitive science. We investigate the stability of response patterns within reasoners and whether variation in these patterns can be used to predict learning effects. We introduce a formal, geometry-based method to quantify distances between individual reasoning patterns and their internal variability, grounded in heuristic theories. The pro...",
-        "category": "cs.NE"
+        "category": "q-bio.NC"
       },
       {
         "title": "NeuroLens: Learning Latent Embeddings of Neural Semantics from Chronic Recordings",
@@ -2421,7 +2423,7 @@
         "link": "http://arxiv.org/abs/2610.02864v1",
         "pdf_link": "https://arxiv.org/pdf/2610.02864v1",
         "summary": "Understanding how neural activity represents higher-order cognition and how these representations evolve over time has long been a central pursuit in neuroscience. However, current analytical tools cannot easily distinguish representational plasticity from recording instability in chronic neural recordings. Here, we introduce NeuroLens (Latent Embeddings of Neural Semantics), a self-supervised model based on the Joint-Embedding Predictive Architecture (JEPA) framework that learns denoised, seman...",
-        "category": "cs.NE"
+        "category": "q-bio.NC"
       },
       {
         "title": "A foundation for systematic analysis of transformers and RNNs for tractography",
@@ -2430,7 +2432,7 @@
         "link": "http://arxiv.org/abs/2610.01894v1",
         "pdf_link": "https://arxiv.org/pdf/2610.01894v1",
         "summary": "Machine learning (ML) has emerged as a promising approach for improving diffusion MRI (dMRI) tractography, a task that remains limited by the intrinsic tension between local diffusion information and global anatomical plausibility. In this work, we systematically evaluate recurrent neural networks (RNNs) and Transformer models for iterative tractography, with particular attention to training strategies, input representations (including convolutional neural network (CNN)-based embeddings and end-...",
-        "category": "cs.NE"
+        "category": "q-bio.NC"
       },
       {
         "title": "Inferring Multi-Timescale Neural Dynamics with Switching Linear Dynamical Systems",
@@ -2439,7 +2441,7 @@
         "link": "http://arxiv.org/abs/2610.01786v1",
         "pdf_link": "https://arxiv.org/pdf/2610.01786v1",
         "summary": "Neural activity often exhibits multiple timescales that can vary with behavioral states and task conditions. Identifying these timescales from neural recordings is important for better understanding neural computation and function. However, traditional approaches based on autocorrelation fitting are difficult to scale to high-dimensional population recordings and can become unreliable when neural dynamics change with behavior. State-space models have been a powerful framework for modeling high-d...",
-        "category": "cs.NE"
+        "category": "q-bio.NC"
       },
       {
         "title": "A High-Density EEG Dataset for Stimulus-Driven Auditory Attention",
@@ -2448,7 +2450,7 @@
         "link": "http://arxiv.org/abs/2610.01303v1",
         "pdf_link": "https://arxiv.org/pdf/2610.01303v1",
         "summary": "Stimulus-driven auditory attention determines which sound gains priority when multiple sources compete without an explicit listening goal, yet most computational studies focus either on acoustic salience or on decoding predefined attended targets. This study investigates instruction-free auditory competition using the Stimulus-driven Auditory Attention (SAAD) paradigm and develops a neurophysiologically informed framework that integrates stimulus-derived sound priority with trial-specific EEG ev...",
-        "category": "cs.NE"
+        "category": "q-bio.NC"
       },
       {
         "title": "Selection rules for the harmonic spectroscopy of animal decisions",
@@ -2457,7 +2459,7 @@
         "link": "http://arxiv.org/abs/2610.00990v1",
         "pdf_link": "https://arxiv.org/pdf/2610.00990v1",
         "summary": "Spectroscopy reads structure by sending a structured probe into a system and measuring what comes back. Here we apply this principle to animal decision-making. Harmonic Theory casts choice as motion on an angular landscape over heading, whose Fourier components form an animal's decision spectrum. We show that the arrangement of cues enters that landscape as a structure factor, so it factors like a diffraction amplitude, and symmetry imposes selection rules: a p-fold cue array annihilates every h...",
-        "category": "cs.NE"
+        "category": "q-bio.NC"
       },
       {
         "title": "One Inference, Four Failure Modes: Formal Models of Why Pain Location Fails",
@@ -2466,7 +2468,7 @@
         "link": "http://arxiv.org/abs/2610.00866v1",
         "pdf_link": "https://arxiv.org/pdf/2610.00866v1",
         "summary": "Patient-reported pain location is diagnostically decisive for some presentations and nearly uninformative for others. A companion paper argues this is not one gradient of diagnostic utility but three distinct failures of localization. This paper gives those failures their mathematics and shows they are one object: a single Bayesian generative model failing at different nodes - the likelihood, the model class, and group- or context-dependence in that same likelihood. The count is not in dispute: ...",
-        "category": "cs.NE"
+        "category": "q-bio.NC"
       },
       {
         "title": "Increasing Width Allows Greedy Layer-wise Training to Rival End-to-End Backpropagation in Self-Supervised Learning",
@@ -2475,7 +2477,7 @@
         "link": "http://arxiv.org/abs/2610.00753v1",
         "pdf_link": "https://arxiv.org/pdf/2610.00753v1",
         "summary": "End-to-end backpropagation has been the dominant mode of training in deep learning, allowing for the coordination of parameter updates across layers of a neural network. Prior studies have explored alternative -- and, in some cases, simpler -- training mechanisms, showing that they can sometimes achieve performance similar to backpropagation. However, the architectural conditions under which locally optimized networks, which avoid end-to-end backpropagation of error, can learn representations co...",
-        "category": "cs.NE"
+        "category": "q-bio.NC"
       },
       {
         "title": "MEG-Mamba: A Scalable State-Space Foundation Model for Magnetoencephalography",
@@ -2484,7 +2486,7 @@
         "link": "http://arxiv.org/abs/2610.00746v1",
         "pdf_link": "https://arxiv.org/pdf/2610.00746v1",
         "summary": "Magnetoencephalography (MEG) is an imaging technique that offers a non-invasive, millisecond-resolution view of human brain activity. The increasing availability of MEG data presents an opportunity to take advantage of a recent advance in artificial intelligence, namely self-supervised foundation models. Existing foundation models for MEG (and electroencephalography) have been built on a transformer architecture. Here, we introduce MEG-Mamba: a generative foundation model for neural activity (so...",
-        "category": "cs.NE"
+        "category": "q-bio.NC"
       },
       {
         "title": "Neuromorphic Pseudo-Random Number Generators with a Low Power Hardware Implementation",
@@ -2493,7 +2495,7 @@
         "link": "http://arxiv.org/abs/2610.00719v1",
         "pdf_link": "https://arxiv.org/pdf/2610.00719v1",
         "summary": "Pseudo-random number generation often requires trade-offs among quality, power consumption, and bandwidth to produce unpredictable sequences of numbers. The brain, on the other hand, efficiently generates unpredictable output complex network dynamics occurring in a high-dimensional state. This state, which is hypothesized to be chaotic, relies on the balance between excitation and inhibition. Here, we investigated if computational models of these chaotic balanced states can be harnessed for Neur...",
-        "category": "cs.NE"
+        "category": "q-bio.NC"
       },
       {
         "title": "Synaptic placement reflects shared input in Drosophila descending neurons",
@@ -2502,7 +2504,7 @@
         "link": "http://arxiv.org/abs/2610.00690v1",
         "pdf_link": "https://arxiv.org/pdf/2610.00690v1",
         "summary": "Network topology describes connections between neurons, whereas synaptic placement specifies how those connections are arranged within individual cells. How these levels of organization correspond remains incompletely understood. Here we show that connectivity between presynaptic neurons is reflected in relative input placement within Drosophila descending neurons (DNs). Across thousands of one-way DN connections in the independently reconstructed MaleCNS and FlyWire brains, inputs from sources ...",
-        "category": "cs.NE"
+        "category": "q-bio.NC"
       },
       {
         "title": "Stochastic Dynamics of Large-Scale Motif-Embedded Spiking Neuronal Networks",
@@ -2511,7 +2513,7 @@
         "link": "http://arxiv.org/abs/2610.00616v1",
         "pdf_link": "https://arxiv.org/pdf/2610.00616v1",
         "summary": "We examine how local motif structure and global network topology jointly shape spiking dynamics in stochastic neuronal networks. Using networks of Izhikevich neurons with Erdős-Rényi (ER) and scale-free (SF) background connectivity, we compare motif-embedded networks with synapse-count-matched, non-motif controls under noise- and stimulus-driven protocols. Motif embedding increases noise-induced coherence in both topologies and provides a smaller improvement in signal transmission, while SF-base...",
-        "category": "cs.NE"
+        "category": "q-bio.NC"
       },
       {
         "title": "Stochastic dynamics and synchronization in motif-based neuronal networks",
@@ -2520,7 +2522,7 @@
         "link": "http://arxiv.org/abs/2610.00597v1",
         "pdf_link": "https://arxiv.org/pdf/2610.00597v1",
         "summary": "Neuronal networks exhibit complex dynamics shaped by connectivity and stochastic input. Empirical studies show that neuronal networks contain recurring subgraphs, or motifs, but the collective influence of different motif types after embedding in large stochastic networks remains less well understood. We construct a spiking network composed of six representative structural classes and examine how intrinsic noise, coupling strength, inter-motif connectivity, network size, and neuronal heterogenei...",
-        "category": "cs.NE"
+        "category": "q-bio.NC"
       },
       {
         "title": "Removing Timing Shortcuts Improves Non-Invasive Brain-to-Text",
@@ -2529,7 +2531,7 @@
         "link": "http://arxiv.org/abs/2609.40359v1",
         "pdf_link": "https://arxiv.org/pdf/2609.40359v1",
         "summary": "We find that major reported improvements in decoding words from non-invasive brain recordings are largely reproducible without any brain data. In the influential work of d'Ascoli et al. (2025), time series of brain activity from subjects perceiving continuous speech are segmented into fixed-length windows starting at each word. A neural network then generates predictions for all of the words in a sentence together. Neighbouring windows partially overlap, implicitly revealing the interval between...",
-        "category": "cs.NE"
+        "category": "q-bio.NC"
       },
       {
         "title": "Disentangling Computation in Multi-Task Neural Networks with the Green's Operator",
@@ -2538,7 +2540,7 @@
         "link": "http://arxiv.org/abs/2609.40292v1",
         "pdf_link": "https://arxiv.org/pdf/2609.40292v1",
         "summary": "How is computation organized and reused across tasks and time in a trained recurrent network? Most analyses emphasize the geometry of neural activity, dynamical motifs, or local perturbation growth. We instead study the network's global first-order perturbation response. The finite-horizon Green's operator maps perturbations at each source along a trajectory to their downstream state-space responses and therefore directly represents perturbation routing. Simple reductions of this operator provid...",
-        "category": "cs.NE"
+        "category": "q-bio.NC"
       },
       {
         "title": "Attraction to hierarchical feature memory explains orientation bias",
@@ -2547,7 +2549,7 @@
         "link": "http://arxiv.org/abs/2609.40204v1",
         "pdf_link": "https://arxiv.org/pdf/2609.40204v1",
         "summary": "When recalling the orientation of recent stimuli, observers are systematically biased away from the cardinal axes. The prevailing explanation is that this ''anti-cardinal bias'' arises because cardinal orientations are encoded with greater neural resources and therefore less noise, consistent with efficient coding of environmentally common features. Under this account, the bias should occur independently for each stimulus; any serial attraction towards previously seen orientations should be inde...",
-        "category": "cs.NE"
+        "category": "q-bio.NC"
       },
       {
         "title": "Belief-Based Maximum Occupancy Principle and Active Inference",
@@ -2556,7 +2558,7 @@
         "link": "http://arxiv.org/abs/2609.39342v1",
         "pdf_link": "https://arxiv.org/pdf/2609.39342v1",
         "summary": "Intrinsic motivation plays a central role in adaptive and goal-directed behavior by conferring agents reward-independent objectives and biases useful to act in noisy and uncertain environments. Active Inference addresses the problem of acting in a partially observable environment through a principled framework for belief updating and action selection. A key component of Active Inference is the specification of prior preferences, which shapes behavior by encoding desirable future outcomes. An int...",
-        "category": "cs.NE"
+        "category": "q-bio.NC"
       },
       {
         "title": "Null-model treatment of the sensory-motor boundary changes an evolutionary connectome comparison",
@@ -2565,7 +2567,7 @@
         "link": "http://arxiv.org/abs/2609.39248v1",
         "pdf_link": "https://arxiv.org/pdf/2609.39248v1",
         "summary": "Randomised copies of a connectome are the usual baseline for asking whether measured wiring matters, and the answer depends on what the randomisation preserves. We evolved embodied foraging agents whose brains are a compressed adult Drosophila connectome (FlyWire v783; 512 cell-type groups and 1,000 Kenyon cells) alongside agents built on randomised wiring, in pre-registered experiments with ten seeds, four ecologies and 600 generations. Two standard randomisations, a column shuffle and degree-p...",
-        "category": "cs.NE"
+        "category": "q-bio.NC"
       },
       {
         "title": "Association profile conditioning in a set-temporal transformer for cross-session intracortical motor decoding",
@@ -2574,7 +2576,7 @@
         "link": "http://arxiv.org/abs/2609.39080v1",
         "pdf_link": "https://arxiv.org/pdf/2609.39080v1",
         "summary": "Intracortical motor decoders degrade across sessions because the set of recorded units changes and persisting units can alter how their firing relates to behavior. Most existing methods update network weights on each new session or rely on unlabeled activity, which does not directly reveal such changes. We present APST, an Association Profile-conditioned Set-Temporal transformer that adapts to new sessions with all network weights frozen. From a few labeled calibration trials, APST summarizes ho...",
-        "category": "cs.NE"
+        "category": "q-bio.NC"
       },
       {
         "title": "Not all solutions are created equal: An analytical dissociation of functional and representational similarity in deep linear neural networks",
@@ -2583,7 +2585,7 @@
         "link": "http://arxiv.org/abs/2609.38998v1",
         "pdf_link": "https://arxiv.org/pdf/2609.38998v1",
         "summary": "A foundational principle of connectionism is that perception, action, and cognition emerge from parallel computations among simple, interconnected units that generate and rely on neural representations. Accordingly, researchers employ multivariate pattern analysis to decode and compare the neural codes of artificial and biological networks, aiming to uncover their functions. However, there is limited analytical understanding of how a network's representation and function relate, despite this bei...",
-        "category": "cs.NE"
+        "category": "q-bio.NC"
       },
       {
         "title": "Future Video Generation Better Aligns with the Human Visual Cortex than Observed Video",
@@ -2592,7 +2594,7 @@
         "link": "http://arxiv.org/abs/2609.38819v1",
         "pdf_link": "https://arxiv.org/pdf/2609.38819v1",
         "summary": "Studying the alignment between the internal representations of vision models and the responses of the visual cortex to the same observed visual stimuli has enabled us to better understand human visual processing. However, studies so far have largely overlooked the fact that the human brain not only processes observed visual stimuli, but also predicts upcoming stimuli based on what has been observed. Accordingly, we hypothesize that internal representations for generating future video frames are ...",
-        "category": "cs.NE"
+        "category": "q-bio.NC"
       },
       {
         "title": "How much of fly walking is written in the wiring?",
@@ -2601,7 +2603,7 @@
         "link": "http://arxiv.org/abs/2609.38665v1",
         "pdf_link": "https://arxiv.org/pdf/2609.38665v1",
         "summary": "Connectome models of the fly nerve cord generate walking-like motor rhythms, but oscillation alone does not show that the specific wiring matters. Here we provide, to our knowledge, the first test of which features of motor output depend on the specific wiring. We simulated the leg motor systems of two independent Drosophila connectomes, with synapse counts as fixed weights and glutamatergic synapses treated as inhibitory, and compared each with six families of rewired networks that preserve pro...",
-        "category": "cs.NE"
+        "category": "q-bio.NC"
       },
       {
         "title": "TERRA: Terrain-Aware Reconstruction, Retargeting and Control for Musculoskeletal Locomotion",
@@ -2610,7 +2612,7 @@
         "link": "http://arxiv.org/abs/2609.38653v1",
         "pdf_link": "https://arxiv.org/pdf/2609.38653v1",
         "summary": "Recent advances in musculoskeletal modeling and reinforcement learning have enabled muscle-actuated agents to reproduce increasingly complex human motions. Yet these capabilities remain largely confined to flat ground, in part because motion datasets rarely include aligned terrain geometry and because retargeting terrain interactions to complex musculoskeletal bodies is challenging. We present TERRA, an end-to-end pipeline for terrain-aware retargeting and control of musculoskeletal locomotion. ...",
-        "category": "cs.NE"
+        "category": "q-bio.NC"
       },
       {
         "title": "Autoregressive Frontier Expansion: Growing Trees with Graph Machine Learning",
@@ -2619,7 +2621,7 @@
         "link": "http://arxiv.org/abs/2609.38506v1",
         "pdf_link": "https://arxiv.org/pdf/2609.38506v1",
         "summary": "Tree-like branching structures are common in nature, from botanical trees to neurons, blood vessels and respiratory trees. Their branching shape often reflects function, making structural modelling central to understanding how these systems work. Because acquiring real-world 3D data is often expensive or infeasible, realistic generative models are valuable for simulation and data augmentation. Existing morphology-specific models either constrain how topology is generated or rely on hand-tuned, m...",
-        "category": "cs.NE"
+        "category": "q-bio.NC"
       },
       {
         "title": "Does Global Neuronal Workspace Theory Explain Phenomenal Consciousness? The Motivated Emotional Mind Challenge",
@@ -2628,7 +2630,7 @@
         "link": "http://arxiv.org/abs/2609.38495v1",
         "pdf_link": "https://arxiv.org/pdf/2609.38495v1",
         "summary": "Global Neuronal Workspace Theory (GNWT) is one of the most extensively developed empirical research programmes on access consciousness. By contrast, the Motivated Emotional Mind (MEM) model proposes an embodied, semi-hierarchical associative memory in which representational selection, action, recurrent reconstruction of modality-specific fields, interoception, and valence form a single functional cycle. This article assesses whether MEM mechanisms can reproduce the functions explained by GNWT an...",
-        "category": "cs.NE"
+        "category": "q-bio.NC"
       },
       {
         "title": "Embodiment-aware control by inference over the operator: a simulation study",
@@ -2637,7 +2639,7 @@
         "link": "http://arxiv.org/abs/2609.38437v1",
         "pdf_link": "https://arxiv.org/pdf/2609.38437v1",
         "summary": "Teleoperation systems are tuned for channel fidelity, while whether the operator experiences the device as part of the body, the Sense of Embodiment (SoE), is measured only afterwards, by questionnaire. Predictive-processing accounts suggest controlling devices to reduce the mismatch between the operator's predictions and the returned feedback, but those predictions are unobservable, and an objective that only penalizes mismatch is minimized by removing feedback. We formulate an embodiment-aware...",
-        "category": "cs.NE"
+        "category": "q-bio.NC"
       },
       {
         "title": "Traversing the solution space of neural networks with Hessian Null Space Continuation",
@@ -2646,7 +2648,7 @@
         "link": "http://arxiv.org/abs/2609.38081v1",
         "pdf_link": "https://arxiv.org/pdf/2609.38081v1",
         "summary": "On a single task, deep networks can learn many solutions, depending on their optimizer, training data, architecture, and hyperparameters. Many of these solutions are mode-connected: rather than isolated points in weight space, they are connected by low-loss regions. Yet how their internal computation varies within these regions is unknown. A parallel line of work has identified the degeneracy of neural representations: many networks reach similar training loss with distinct internal structures. ...",
-        "category": "cs.NE"
+        "category": "q-bio.NC"
       },
       {
         "title": "Which Attention Heads are like the Human Head? Not the Ones that Compute",
@@ -2655,7 +2657,7 @@
         "link": "http://arxiv.org/abs/2609.37991v1",
         "pdf_link": "https://arxiv.org/pdf/2609.37991v1",
         "summary": "Brain-AI alignment is often interpreted as a sign that model and brain perform similar computations. Whether the aligned units are causally involved in model computation is rarely checked. On an abstract pattern-completion task (AAABAAA $\\rightarrow$ B), we compare LLM attention-head representations with human EEG and test how ablating those heads affects task performance. Alignment and causation dissociate: brain-aligned heads contribute to performance, but their removal is substantially less d...",
-        "category": "cs.NE"
+        "category": "q-bio.NC"
       },
       {
         "title": "Flattening the Connectome Spectrum: A Spectral Filter for FC Induces a Pretraining Target for fMRI Encoders",
@@ -2664,7 +2666,7 @@
         "link": "http://arxiv.org/abs/2609.37642v1",
         "pdf_link": "https://arxiv.org/pdf/2609.37642v1",
         "summary": "Self-supervised pretraining reshaped prediction in language and vision, and brain foundation models (BFMs) inherited its promise. Representations learned from large unlabelled corpora should capture individual functional dynamics and generalise across cohorts. However, kernel ridge regression (KRR) fitted on functional connectivity (FC) matrices still predicts individual phenotypes more accurately than any BFM we tested. In this paper, we show that KRR is weighted by the eigenvalues of the FC wh...",
-        "category": "cs.NE"
+        "category": "q-bio.NC"
       },
       {
         "title": "An adaptive fractional state links circuit mechanisms to cortical dynamics across the visual hierarchy",
@@ -2673,7 +2675,7 @@
         "link": "http://arxiv.org/abs/2609.37355v1",
         "pdf_link": "https://arxiv.org/pdf/2609.37355v1",
         "summary": "Cortical circuits must respond flexibly to new inputs while integrating information about the past, yet the way in which neural activity reconciles these competing demands remains unclear. Combining Neuropixels recordings from six mouse visual areas with mechanistic circuit modeling, we identify a dynamical regime in which heavy-tailed superdiffusive fluctuations coexist with long-range temporal dependence and oscillations. We formalize this regime as the adaptive fractional (AF) state, using an...",
-        "category": "cs.NE"
+        "category": "q-bio.NC"
       },
       {
         "title": "Volcanite: Commodity-Hardware Segmentation Volume Visualization for Connectomics and Beyond",
@@ -2682,7 +2684,7 @@
         "link": "http://arxiv.org/abs/2609.36898v1",
         "pdf_link": "https://arxiv.org/pdf/2609.36898v1",
         "summary": "Modern imaging produces terabyte-scale segmentation volumes, assigning each voxel an object label. These categorical, boundary-sensitive and label-rich data underpin connectomics and other imaging-driven fields, yet their scale often forces interpretation through slices, approximate meshes or distributed workflows that obscure spatial context and voxel-level defects. Here we show that such volumes can be explored directly on commodity hardware with Volcanite, an open-source framework for dense-s...",
-        "category": "cs.NE"
+        "category": "q-bio.NC"
       },
       {
         "title": "From Neurons to Conversation: Speech Brain-Computer Interfaces",
@@ -2691,7 +2693,7 @@
         "link": "http://arxiv.org/abs/2609.36736v1",
         "pdf_link": "https://arxiv.org/pdf/2609.36736v1",
         "summary": "Speech brain-computer interfaces (BCIs) aim to restore communication by transforming neural activity related to speech, language, or communicative intent into external outputs such as text, synthesized voice, or avatar control. Recent advances in intracortical and electrocorticographic recording, deep sequence models, and language-model-assisted decoding have enabled rapid progress, including high-performance attempted-speech decoding and increasingly naturalistic speech synthesis. Yet these ach...",
-        "category": "cs.NE"
+        "category": "q-bio.NC"
       },
       {
         "title": "Neural Structural Reasoner: A Brain-inspired Architecture for Reasoning over Structured Knowledge",
@@ -2700,7 +2702,7 @@
         "link": "http://arxiv.org/abs/2609.36620v1",
         "pdf_link": "https://arxiv.org/pdf/2609.36620v1",
         "summary": "Structural reasoning, the ability to recognize and make inferences over the relational structure between objects and concepts, is a hallmark of human cognition, yet prevailing methods often collapse relational topology into flat embeddings, cannot discover hidden structure and lack interpretability. We introduce Neural Structural Reasoner (NSR), a brain-inspired network that preserves relational structure directly in the connectivity and dynamics of coupled neuronal populations. NSR draws inspir...",
-        "category": "cs.NE"
+        "category": "q-bio.NC"
       },
       {
         "title": "Large-scale factor analysis shows machine intelligence is only partially interpretable",
@@ -2709,7 +2711,7 @@
         "link": "http://arxiv.org/abs/2609.36515v1",
         "pdf_link": "https://arxiv.org/pdf/2609.36515v1",
         "summary": "A common assumption in language model development is that cognitive abilities are organized around a general, domain-free intelligence factor, like fluid intelligence in humans. This assumption is rarely tested directly, and prior attempts have done so only at a much smaller scale. We take a latent variable approach to intelligence in language models, similar to how psychometricians study psychological constructs. Performance in every specific problem set is influenced by a domain-specific and a...",
-        "category": "cs.NE"
+        "category": "q-bio.NC"
       }
     ],
     "stat.ML": [
