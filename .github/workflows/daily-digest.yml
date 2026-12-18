@@ -1,10 +1,20 @@
 name: arXiv Daily Digest
 
 on:
+  push:
+    branches: [main]
+    paths:
+      - generate_json.py
+      - fetch_arxiv.py
+      - .github/workflows/daily-digest.yml
   schedule:
     # Run every day at 9:00 AM UTC (6:00 PM JST)
     - cron: '0 9 * * *'
   workflow_dispatch:  # Allow manual triggering
+
+concurrency:
+  group: daily-digest-${{ github.ref }}
+  cancel-in-progress: false
 
 permissions:
   contents: write
@@ -12,6 +22,8 @@ permissions:
 jobs:
   fetch-and-generate:
     runs-on: ubuntu-latest
+    outputs:
+      digest_ref: ${{ steps.push.outputs.digest_ref }}
 
     steps:
     - name: Checkout repository
@@ -32,9 +44,22 @@ jobs:
         python fetch_arxiv.py
 
     - name: Commit and push digest
+      id: push
       run: |
         git config --local user.email "github-actions[bot]@users.noreply.github.com"
         git config --local user.name "github-actions[bot]"
-        git add digests/ pages/
+        git add digests/ pages/digests/ pages/digests_index.json
         git diff --staged --quiet || git commit -m "📚 Daily arXiv digest - $(date +'%Y-%m-%d')"
         git push
+        echo "digest_ref=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+
+  deploy:
+    if: github.ref == 'refs/heads/main'
+    needs: fetch-and-generate
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    uses: ./.github/workflows/deploy-pages.yml
+    with:
+      git_ref: ${{ needs.fetch-and-generate.outputs.digest_ref }}

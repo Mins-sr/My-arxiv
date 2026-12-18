@@ -12,6 +12,8 @@ from pathlib import Path
 import json
 import time
 
+from generate_json import generate_indexed_json
+
 
 class ArxivFetcher:
     """Fetches papers from arXiv API"""
@@ -64,7 +66,7 @@ class ArxivFetcher:
             req = urllib.request.Request(url)
             req.add_header('User-Agent', 'Mozilla/5.0 (arXiv Daily Digest Bot)')
 
-            with urllib.request.urlopen(req) as response:
+            with urllib.request.urlopen(req, timeout=30) as response:
                 data = response.read()
 
             # Parse XML
@@ -103,8 +105,7 @@ class ArxivFetcher:
             return papers
 
         except Exception as e:
-            print(f"Error fetching papers from {category}: {e}")
-            return []
+            raise RuntimeError(f"Error fetching papers from {category}: {e}") from e
 
     def fetch_all_categories(self, target_date=None):
         """Fetch papers from all configured categories"""
@@ -219,23 +220,12 @@ def main():
 
         if papers:
             # Generate digest
-            digest_file = fetcher.generate_digest()
+            fetcher.generate_digest()
             print(f"\n✓ Successfully generated digest with {len(papers)} papers")
         else:
-            print("\n✗ No papers found")
+            raise RuntimeError("No papers found; refusing to publish a stale digest")
 
-    # Generate JSON for web UI
-    try:
-        import subprocess
-        print("\nGenerating JSON for web UI...")
-        result = subprocess.run(['python3', 'generate_json.py'],
-                              capture_output=True, text=True)
-        if result.returncode == 0:
-            print("✓ JSON generated successfully")
-        else:
-            print(f"⚠ JSON generation failed: {result.stderr}")
-    except Exception as e:
-        print(f"⚠ Could not generate JSON: {e}")
+    generate_indexed_json()
 
 
 if __name__ == '__main__':

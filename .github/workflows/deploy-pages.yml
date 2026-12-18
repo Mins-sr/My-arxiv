@@ -7,6 +7,12 @@ on:
     paths:
       - 'pages/**'
   workflow_dispatch:  # Allow manual triggering
+  workflow_call:
+    inputs:
+      git_ref:
+        description: Exact digest commit to publish
+        required: true
+        type: string
 
 # Sets permissions of the GITHUB_TOKEN to allow deployment to GitHub Pages
 permissions:
@@ -28,6 +34,8 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+        with:
+          ref: ${{ inputs.git_ref || github.sha }}
 
       - name: Setup Pages
         uses: actions/configure-pages@v4

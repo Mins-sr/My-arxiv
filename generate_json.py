@@ -4,6 +4,7 @@ Convert arXiv digest markdown files to JSON for web display
 Generates indexed JSON structure for improved performance
 """
 
+import argparse
 import json
 import re
 from pathlib import Path
@@ -23,7 +24,7 @@ def parse_digest_markdown(md_file):
     total_papers = int(total_match.group(1)) if total_match else 0
 
     # Split by category sections
-    category_sections = re.split(r'\n## ([\w.]+)\n', content)[1:]
+    category_sections = re.split(r'\n## ([\w.-]+)\n', content)[1:]
 
     papers_by_category = {}
 
@@ -83,8 +84,7 @@ def generate_indexed_json(digests_dir='digests', output_dir='pages'):
     digest_files = sorted(digests_path.glob('arxiv_digest_*.md'), reverse=True)
 
     if not digest_files:
-        print("No digest files found")
-        return
+        raise ValueError(f"No digest files found in {digests_path}")
 
     index_data = []
     all_categories = set()
@@ -93,6 +93,12 @@ def generate_indexed_json(digests_dir='digests', output_dir='pages'):
         print(f"Processing {digest_file.name}")
         try:
             digest_data = parse_digest_markdown(digest_file)
+
+            if digest_file.name != f"arxiv_digest_{digest_data['date']}.md":
+                raise ValueError("Digest date does not match its filename")
+            paper_count = sum(map(len, digest_data['categories'].values()))
+            if not paper_count or paper_count != digest_data['total_papers']:
+                raise ValueError("Digest paper count does not match its contents")
 
             # Collect categories
             categories = list(digest_data['categories'].keys())
@@ -117,7 +123,7 @@ def generate_indexed_json(digests_dir='digests', output_dir='pages'):
             print(f"  → Created {date_file.name}")
 
         except Exception as e:
-            print(f"Error processing {digest_file.name}: {e}")
+            raise ValueError(f"Could not index {digest_file.name}: {e}") from e
 
     # Save index file
     index_file = output_path / 'digests_index.json'
@@ -167,26 +173,13 @@ def generate_legacy_json(digests_dir='digests', output_dir='pages'):
 
 def main():
     """Main function"""
-    print("=" * 60)
-    print("arXiv Digest JSON Generator")
-    print("=" * 60)
-    print()
-
-    # Generate indexed JSON structure (new format)
-    print("Generating indexed JSON structure...")
-    print("-" * 60)
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--legacy', action='store_true',
+                        help='Also regenerate the legacy JSON snapshot (local use only)')
+    args = parser.parse_args()
     generate_indexed_json()
-
-    print()
-    print("-" * 60)
-    print("Generating legacy JSON (backwards compatibility)...")
-    print("-" * 60)
-    generate_legacy_json()
-
-    print()
-    print("=" * 60)
-    print("✓ All JSON files generated successfully")
-    print("=" * 60)
+    if args.legacy:
+        generate_legacy_json()
 
 
 if __name__ == '__main__':
