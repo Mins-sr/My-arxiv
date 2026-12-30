@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-29 16:56:52",
-  "total_digests": 363,
+  "last_updated": "2026-12-30 16:48:11",
+  "total_digests": 364,
   "all_categories": [
     "cs.AI",
     "cs.CL",
@@ -11,6 +11,28 @@
     "stat.ML"
   ],
   "digests": [
+    {
+      "date": "2026-12-30",
+      "total_papers": 350,
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.CV",
+        "cs.LG",
+        "cs.NE",
+        "q-bio.NC",
+        "stat.ML"
+      ],
+      "category_counts": {
+        "cs.AI": 50,
+        "cs.CL": 50,
+        "cs.CV": 50,
+        "cs.LG": 50,
+        "cs.NE": 50,
+        "q-bio.NC": 50,
+        "stat.ML": 50
+      }
+    },
     {
       "date": "2026-12-29",
       "total_papers": 350,
